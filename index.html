@@ -6,9 +6,13 @@
   <title>Kishan C | Software Engineer | Portfolio</title>
   <meta name="description" content="Welcome to the portfolio of Kishan C, a Passionate Software Engineer specializing in Full Stack, Java, and React development. Explorer of scalable, modern, and user-centric web applications.">
   <meta name="keywords" content="Kishan C, Software Engineer, Java Developer, React Developer, Full Stack Portfolio, Web Developer, Dr NGP Institute of Technology">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
+
+  <!-- Marvel Spotlight Mesh Backdrop -->
+  <div class="marvel-grid-backdrop"></div>
 
   <!-- Background Animated Blobs -->
   <div class="bg-blobs">
@@ -17,13 +21,26 @@
     <div class="blob blob-3"></div>
   </div>
 
+  <!-- Mobile Nav Drawer Overlay & Container -->
+  <div class="mobile-nav-overlay"></div>
+  <div class="mobile-nav-drawer">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
   <!-- Scroll Progress Indicator -->
   <header>
     <div class="scroll-progress"></div>
     <div class="container nav-container">
-      <a href="#top" class="logo">
-        <div class="logo-icon">K</div>
-        <span class="logo-text text-gradient">Kishan.dev</span>
+      <a href="#top" class="logo-brand">
+        <div class="logo-box">KISHAN C</div>
+        <span class="logo-sub">SOFTWARE ENGINEER</span>
       </a>
       <nav>
         <ul>
@@ -35,8 +52,13 @@
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
-      <div>
+      <div style="display: flex; align-items: center; gap: 1rem;">
         <a href="#contact" class="btn btn-secondary" style="padding: 0.5rem 1.25rem; font-size: 0.85rem;">Let's Talk</a>
+        <button class="mobile-nav-toggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
       </div>
     </div>
   </header>
@@ -52,17 +74,17 @@
         <!-- Rotating Role Typewriter Slider -->
         <div class="role-container">
           <div class="role-slider">
-            <span class="role-item">Full Stack Developer</span>
-            <span class="role-item">Java Developer</span>
-            <span class="role-item">React Developer</span>
-            <span class="role-item">Problem Solver</span>
-            <span class="role-item">Full Stack Developer</span>
+            <span class="role-item">Full Stack Engineer</span>
+            <span class="role-item">Full Stack Builder</span>
+            <span class="role-item">Java Tech Engineer</span>
+            <span class="role-item">Cloud & AI Explorer</span>
+            <span class="role-item">Full Stack Engineer</span>
           </div>
           <span class="role-cursor"></span>
         </div>
 
         <p class="hero-description">
-          Building highly-performant, scalable, and beautifully designed web systems. Specialized in full-stack engineering and cloud-native solutions.
+          Passionate about building efficient, scalable, and user-focused web systems. Specialized in full-stack engineering, cloud fundamentals, and cognitive AI integrations.
         </p>
 
         <div class="hero-actions">
@@ -79,79 +101,100 @@
           <a href="https://github.com/Kishanfdt" target="_blank" class="btn-icon" aria-label="GitHub">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
           </a>
-          <a href="https://www.linkedin.com/in/kishan-c-3b023b314/" target="_blank" class="btn-icon" aria-label="LinkedIn">
+          <a href="https://shorturl.at/ls2ls" target="_blank" class="btn-icon" aria-label="LinkedIn">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
           </a>
-          <a href="#" class="btn btn-secondary" style="height: 44px; display: inline-flex; align-items: center; gap: 0.5rem;" download>
+          <a href="#contact" class="btn btn-secondary" style="height: 44px; display: inline-flex; align-items: center; gap: 0.5rem;">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
             <span>Resume</span>
           </a>
         </div>
+
+        <!-- System Status Panel -->
+        <div class="system-status-panel">
+          <div class="system-indicator">
+            <span class="system-label">System Core</span>
+            <span class="system-value"><span class="system-dot pulsing"></span>KISHAN.v1.0.4</span>
+          </div>
+          <div class="system-indicator">
+            <span class="system-label">Latency</span>
+            <span class="system-value" style="color: var(--accent-cyan);">24 ms</span>
+          </div>
+          <div class="system-indicator">
+            <span class="system-label">Sync State</span>
+            <span class="system-value" style="color: var(--accent-purple);">ACTIVE</span>
+          </div>
+          <div class="system-indicator">
+            <span class="system-label">Integrity</span>
+            <span class="system-value">SECURED</span>
+          </div>
+        </div>
+
+        <!-- System Diagnostics Console -->
+        <div class="system-console-wrapper">
+          <div class="system-console">
+            <div class="system-console-header">
+              <span>System Monitor & Compiler Logs</span>
+              <div class="stark-console-dots">
+                <div class="ui-dot"></div>
+                <div class="ui-dot"></div>
+                <div class="ui-dot"></div>
+              </div>
+            </div>
+            <div class="system-console-lines" id="console-lines">
+              <p class="console-line">> <span class="console-text" id="console-txt">Initializing compiler sync...</span><span class="system-cursor"></span></p>
+            </div>
+          </div>
+        </div>
       </div>
 
-      <!-- Right Hero Graphic -->
+      <!-- Right Hero Graphic (Circular Dashboard HUD profile photo) -->
       <div class="hero-visual">
-        <svg class="tech-graphic" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <!-- Background Grid Matrix -->
-          <defs>
-            <pattern id="hero-grid-pat" width="40" height="40" patternUnits="userSpaceOnUse">
-              <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255, 255, 255, 0.03)" stroke-width="1" />
-            </pattern>
-          </defs>
-          <rect width="500" height="500" fill="url(#hero-grid-pat)" rx="20" />
-          
-          <!-- Outer Orbit (dashed) -->
-          <circle cx="250" cy="250" r="180" stroke="rgba(6, 182, 212, 0.15)" stroke-width="1.5" class="tech-dash tech-orbit" />
-          <!-- Inner Orbit (purple) -->
-          <circle cx="250" cy="250" r="130" stroke="rgba(124, 58, 237, 0.2)" stroke-width="2" class="tech-orbit-counter" stroke-dasharray="150 40 80 50" />
-          
-          <!-- Central Sphere (Pulsing glowing portal) -->
-          <circle cx="250" cy="250" r="60" fill="rgba(79, 70, 229, 0.1)" stroke="url(#hero-grad-2)" stroke-width="3" class="tech-pulse" />
-          <circle cx="250" cy="250" r="30" fill="rgba(6, 182, 212, 0.2)" />
-          
-          <!-- Abstract Floating Nodes -->
-          <!-- Node 1 (React symbol stylized) -->
-          <g class="tech-float-node" style="transform: translate(110px, 120px);">
-            <rect width="70" height="45" rx="10" fill="rgba(24, 24, 27, 0.85)" stroke="rgba(6, 182, 212, 0.3)" stroke-width="1" />
-            <text x="12" y="27" fill="#06B6D4" font-family="monospace" font-size="12">&lt;div/&gt;</text>
-            <circle cx="55" cy="15" r="4" fill="#06B6D4" class="tech-pulse" />
-          </g>
-          
-          <!-- Node 2 (Java class/backend block) -->
-          <g class="tech-float-node" style="transform: translate(320px, 90px); animation-delay: -1.5s;">
-            <rect width="80" height="45" rx="10" fill="rgba(24, 24, 27, 0.85)" stroke="rgba(124, 58, 237, 0.3)" stroke-width="1" />
-            <text x="12" y="27" fill="#7C3AED" font-family="monospace" font-size="12">class {}</text>
-            <circle cx="65" cy="15" r="4" fill="#7C3AED" class="tech-pulse" />
-          </g>
-
-          <!-- Node 3 (Cloud service representation) -->
-          <g class="tech-float-node" style="transform: translate(330px, 320px); animation-delay: -3s;">
-            <rect width="85" height="45" rx="10" fill="rgba(24, 24, 27, 0.85)" stroke="rgba(16, 185, 129, 0.3)" stroke-width="1" />
-            <text x="12" y="27" fill="#10B981" font-family="monospace" font-size="11">AWS API</text>
-            <circle cx="70" cy="15" r="4" fill="#10B981" class="tech-pulse" />
-          </g>
-          
-          <!-- Node 4 (Problem Solver / Database representation) -->
-          <g class="tech-float-node" style="transform: translate(90px, 330px); animation-delay: -0.7s;">
-            <rect width="80" height="45" rx="10" fill="rgba(24, 24, 27, 0.85)" stroke="rgba(79, 70, 229, 0.3)" stroke-width="1" />
-            <text x="12" y="27" fill="#4F46E5" font-family="monospace" font-size="11">O(log N)</text>
-            <circle cx="65" cy="15" r="4" fill="#4F46E5" class="tech-pulse" />
-          </g>
-
-          <!-- Constellation lines -->
-          <line x1="180" y1="142" x2="220" y2="210" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
-          <line x1="320" y1="135" x2="280" y2="210" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
-          <line x1="330" y1="342" x2="280" y2="290" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
-          <line x1="170" y1="352" x2="220" y2="290" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
-
-          <!-- Gradients Definitions -->
-          <defs>
-            <linearGradient id="hero-grad-2" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#4F46E5" />
-              <stop offset="100%" stop-color="#7C3AED" />
-            </linearGradient>
-          </defs>
-        </svg>
+        <div class="reactor-wrapper">
+          <div class="reactor-container">
+            <!-- Concentric HUD rings -->
+            <div class="reactor-ring outer-gold"></div>
+            <div class="reactor-ring mid-cyan"></div>
+            <div class="reactor-ring inner-bracket"></div>
+            
+            <!-- Brackets -->
+            <div class="reactor-brackets">
+              <span class="reactor-bracket tl"></span>
+              <span class="reactor-bracket tr"></span>
+              <span class="reactor-bracket bl"></span>
+              <span class="reactor-bracket br"></span>
+            </div>
+            
+            <!-- Laser Scan Pulse -->
+            <div class="reactor-scan-pulse"></div>
+            
+            <!-- Glass segments grid overlay -->
+            <div class="reactor-glass-overlay"></div>
+            
+            <!-- Profile Image inside core -->
+            <div class="reactor-core">
+              <img src="profile.jpg" alt="Kishan C" class="reactor-image">
+            </div>
+            
+            <!-- Floating Skill Badges -->
+            <div class="reactor-node node-react">
+              <i class="devicon-react-original colored"></i>
+              <span>React</span>
+            </div>
+            <div class="reactor-node node-java">
+              <i class="devicon-java-plain colored"></i>
+              <span>Java</span>
+            </div>
+            <div class="reactor-node node-aws">
+              <i class="devicon-amazonwebservices-plain colored"></i>
+              <span>AWS</span>
+            </div>
+            <div class="reactor-node node-git">
+              <i class="devicon-git-plain colored"></i>
+              <span>Git</span>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -168,10 +211,10 @@
         <div class="about-text">
           <h3 class="text-gradient" style="font-family: var(--font-heading); font-size: 1.75rem; font-weight: 700;">Who I Am</h3>
           <p class="about-para">
-            Passionate about building efficient, scalable, user-focused software solutions while continuously improving programming, problem-solving, and modern development skills.
+            Passionate about building efficient, scalable, and user-focused applications while continuously enhancing skills in programming, problem-solving, and modern development technologies. Eager to learn new tools, frameworks, and best practices to develop innovative software solutions that improve user experience and solve real-world challenges.
           </p>
           <p class="about-para" style="color: var(--text-muted); font-size: 1rem;">
-            With a solid engineering background in Information Technology, I love solving architectural bottlenecks and structuring robust systems, utilizing clean code principles in frontend ecosystems and robust backend workflows.
+            With a solid engineering background in B.Tech Information Technology, I enjoy resolving architectural bottlenecks, scripting smart systems, and developing interactive AI-driven frontends.
           </p>
           <ul class="about-details">
             <li>
@@ -180,22 +223,22 @@
             </li>
             <li>
               <svg class="about-details-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>Focus: <strong>Full Stack</strong></span>
+              <span>Focus: <strong>Full Stack & AI</strong></span>
             </li>
             <li>
               <svg class="about-details-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>Cloud: <strong>AWS & Generative AI</strong></span>
+              <span>Soft Skills: <strong>Leadership & Teamwork</strong></span>
             </li>
             <li>
               <svg class="about-details-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>Location: <strong>India</strong></span>
+              <span>Strengths: <strong>Time Management</strong></span>
             </li>
           </ul>
         </div>
 
         <div class="about-stats">
           <div class="stat-item">
-            <span class="stat-number">7.96</span>
+            <span class="stat-number">7.91</span>
             <span class="stat-label">B.Tech CGPA</span>
           </div>
           <div class="stat-item">
@@ -203,8 +246,8 @@
             <span class="stat-label">Higher Secondary</span>
           </div>
           <div class="stat-item">
-            <span class="stat-number">10+</span>
-            <span class="stat-label">Tech Competencies</span>
+            <span class="stat-number">4+</span>
+            <span class="stat-label">Soft Skills</span>
           </div>
         </div>
       </div>
@@ -223,7 +266,7 @@
         <!-- Java -->
         <div class="glass-card skill-card">
           <div class="skill-icon-wrap">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path><path d="M2 10h20"></path></svg>
+            <i class="devicon-java-plain colored"></i>
           </div>
           <h3 class="skill-title">Java</h3>
           <div class="skill-progress-wrap" title="Proficiency: 90%">
@@ -234,7 +277,7 @@
         <!-- HTML5 -->
         <div class="glass-card skill-card">
           <div class="skill-icon-wrap">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            <i class="devicon-html5-plain colored"></i>
           </div>
           <h3 class="skill-title">HTML5</h3>
           <div class="skill-progress-wrap" title="Proficiency: 95%">
@@ -245,7 +288,7 @@
         <!-- CSS3 -->
         <div class="glass-card skill-card">
           <div class="skill-icon-wrap">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+            <i class="devicon-css3-plain colored"></i>
           </div>
           <h3 class="skill-title">CSS3</h3>
           <div class="skill-progress-wrap" title="Proficiency: 95%">
@@ -256,7 +299,7 @@
         <!-- React JS -->
         <div class="glass-card skill-card">
           <div class="skill-icon-wrap">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="12" rx="3" ry="9" transform="rotate(30 12 12)"></ellipse><ellipse cx="12" cy="12" rx="3" ry="9" transform="rotate(90 12 12)"></ellipse><ellipse cx="12" cy="12" rx="3" ry="9" transform="rotate(150 12 12)"></ellipse></svg>
+            <i class="devicon-react-original colored"></i>
           </div>
           <h3 class="skill-title">React JS</h3>
           <div class="skill-progress-wrap" title="Proficiency: 92%">
@@ -267,7 +310,7 @@
         <!-- SQL -->
         <div class="glass-card skill-card">
           <div class="skill-icon-wrap">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path></svg>
+            <i class="devicon-mysql-plain colored"></i>
           </div>
           <h3 class="skill-title">SQL</h3>
           <div class="skill-progress-wrap" title="Proficiency: 85%">
@@ -278,7 +321,7 @@
         <!-- AWS Fundamentals -->
         <div class="glass-card skill-card">
           <div class="skill-icon-wrap">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path><path d="M12 11v6"></path><path d="M9 14h6"></path></svg>
+            <i class="devicon-amazonwebservices-plain-wordmark colored"></i>
           </div>
           <h3 class="skill-title">AWS Cloud</h3>
           <div class="skill-progress-wrap" title="Proficiency: 80%">
@@ -289,7 +332,7 @@
         <!-- Problem Solving -->
         <div class="glass-card skill-card">
           <div class="skill-icon-wrap">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18.36 6.64a9 9 0 1 1-12.73 0"></path><line x1="12" y1="2" x2="12" y2="12"></line></svg>
+            <i class="devicon-javascript-plain colored"></i>
           </div>
           <h3 class="skill-title">Algorithms</h3>
           <div class="skill-progress-wrap" title="Proficiency: 88%">
@@ -300,7 +343,7 @@
         <!-- Git -->
         <div class="glass-card skill-card">
           <div class="skill-icon-wrap">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><line x1="6" y1="9" x2="6" y2="15"></line><path d="M9 18h3a3 3 0 0 0 3-3V9"></path></svg>
+            <i class="devicon-git-plain colored"></i>
           </div>
           <h3 class="skill-title">Git</h3>
           <div class="skill-progress-wrap" title="Proficiency: 90%">
@@ -311,7 +354,7 @@
         <!-- REST APIs -->
         <div class="glass-card skill-card">
           <div class="skill-icon-wrap">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="3" x2="6" y2="21"></line><line x1="18" y1="3" x2="18" y2="21"></line><line x1="6" y1="12" x2="18" y2="12"></line></svg>
+            <i class="devicon-nodejs-plain colored"></i>
           </div>
           <h3 class="skill-title">REST APIs</h3>
           <div class="skill-progress-wrap" title="Proficiency: 92%">
@@ -322,7 +365,7 @@
         <!-- Responsive Design -->
         <div class="glass-card skill-card">
           <div class="skill-icon-wrap">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+            <i class="devicon-chrome-plain colored"></i>
           </div>
           <h3 class="skill-title">Responsive</h3>
           <div class="skill-progress-wrap" title="Proficiency: 95%">
@@ -345,39 +388,38 @@
         <!-- Project 1: Frameverse -->
         <div class="glass-card project-card">
           <div class="project-info">
-            <span class="project-tag">Entertainment & Discovery</span>
+            <span class="project-tag">Sep 2025 | Cinema & Community</span>
             <h3 class="project-title">Frameverse</h3>
             <p class="project-description">
-              Developed a cinematic discovery platform built using React and styled with premium CSS layouts. Implements API endpoints with complex metadata pipelines for rich data loading.
+              Developed Frameverse, a full-stack cinematic discovery and community platform that allows users to explore movies, TV shows, and anime using real-time data from TMDB APIs. Demonstrates scalable frontend architecture and API-driven design.
             </p>
             <ul class="project-features">
               <li>
                 <svg class="project-feature-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span>Trending Movies & TV Shows</span>
+                <span>Trending Content & Discovery</span>
               </li>
               <li>
                 <svg class="project-feature-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span>Anime & Custom Favorites</span>
+                <span>Trailers & Detailed Media Pages</span>
               </li>
               <li>
                 <svg class="project-feature-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span>TMDB API Integration</span>
+                <span>Cast & Crew Information</span>
               </li>
               <li>
                 <svg class="project-feature-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span>Detailed Info Modals</span>
+                <span>User Favorites System</span>
               </li>
             </ul>
             <div class="project-tech">
-              <span class="tech-badge">React</span>
-              <span class="tech-badge">HTML5</span>
-              <span class="tech-badge">CSS3</span>
-              <span class="tech-badge">TMDB API</span>
-              <span class="tech-badge">Responsive</span>
+              <span class="tech-badge"><i class="devicon-react-original colored"></i> React JS</span>
+              <span class="tech-badge"><i class="devicon-nodejs-plain colored"></i> Node.js</span>
+              <span class="tech-badge"><i class="devicon-chrome-plain colored"></i> TMDB API</span>
+              <span class="tech-badge"><i class="devicon-javascript-plain colored"></i> JavaScript</span>
             </div>
             <div class="project-links">
               <a href="#" class="btn btn-secondary" style="padding: 0.6rem 1.25rem; font-size: 0.85rem;">Demo</a>
-              <a href="#" class="btn-icon" aria-label="GitHub Repository">
+              <a href="https://github.com/Kishanfdt/Frameverse" target="_blank" class="btn-icon" aria-label="GitHub Repository">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
               </a>
             </div>
@@ -404,42 +446,42 @@
           </div>
         </div>
 
-        <!-- Project 2: LinkEnhancer -->
+        <!-- Project 2: LinkEnhancer / URL Enhancer -->
         <div class="glass-card project-card">
           <div class="project-info">
-            <span class="project-tag">AI Analytics & Utilities</span>
-            <h3 class="project-title">LinkEnhancer</h3>
+            <span class="project-tag">Sep 2023 | AI & Analytics</span>
+            <h3 class="project-title">URL Enhancer (LinkEnhancer)</h3>
             <p class="project-description">
-              Enterprise-ready URL Shortener featuring automated, AI-driven traffic insights. Integrated with Gemini AI for predictive click heuristics and dashboard analytics.
+              A sleek, modern, enterprise-ready URL Shortener and click-telemetry analytics platform. Integrates Gemini AI to inspect links, predict click-through-rates (CTR), and automate campaign tracking.
             </p>
             <ul class="project-features">
               <li>
                 <svg class="project-feature-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span>AI Click Predictions</span>
+                <span>Gemini AI Link Inspection</span>
               </li>
               <li>
                 <svg class="project-feature-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span>Comprehensive Visual Dashboard</span>
+                <span>Predictive Click-Through (CTR)</span>
               </li>
               <li>
                 <svg class="project-feature-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span>Express & Node.js API Gateway</span>
+                <span>Automatic Campaign Tracking</span>
               </li>
               <li>
                 <svg class="project-feature-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span>MongoDB Scale Architecture</span>
+                <span>Telemetry Analytics Dashboard</span>
               </li>
             </ul>
             <div class="project-tech">
-              <span class="tech-badge">React</span>
-              <span class="tech-badge">Node.js</span>
-              <span class="tech-badge">Express</span>
-              <span class="tech-badge">MongoDB</span>
-              <span class="tech-badge">Gemini AI</span>
+              <span class="tech-badge"><i class="devicon-react-original colored"></i> React JS</span>
+              <span class="tech-badge"><i class="devicon-mongodb-plain colored"></i> MongoDB</span>
+              <span class="tech-badge"><i class="devicon-nodejs-plain colored"></i> Node.js</span>
+              <span class="tech-badge"><i class="devicon-express-original colored"></i> Express</span>
+              <span class="tech-badge"><i class="devicon-google-plain colored"></i> Gemini AI</span>
             </div>
             <div class="project-links">
               <a href="#" class="btn btn-secondary" style="padding: 0.6rem 1.25rem; font-size: 0.85rem;">Demo</a>
-              <a href="#" class="btn-icon" aria-label="GitHub Repository">
+              <a href="https://github.com/Kishanfdt/-URL-Shortener-application" target="_blank" class="btn-icon" aria-label="GitHub Repository">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13v3.87"></path></svg>
               </a>
             </div>
@@ -464,38 +506,40 @@
           </div>
         </div>
 
-        <!-- Project 3: IoT Agriculture Monitoring System -->
+        <!-- Project 3: IoT based Agriculture Monitoring System -->
         <div class="glass-card project-card">
           <div class="project-info">
-            <span class="project-tag">Embedded Systems & Hardware</span>
+            <span class="project-tag">Jun 2025 | IoT & Embedded</span>
             <h3 class="project-title">IoT Agriculture Monitoring</h3>
             <p class="project-description">
-              Precision agriculture dashboard aggregating live sensor data streams for moisture, humidity, and temperature. Constructed with BlinkIO API modules.
+              Developed a functional crop monitoring system using BlinkIO to enhance interactive agricultural practices. Helps farmers remotely track soil moisture and ambient temperatures to mitigate crop loss.
             </p>
             <ul class="project-features">
               <li>
                 <svg class="project-feature-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span>Real-time Soil Moisture Metrics</span>
+                <span>BlinkIO Live Dashboard</span>
               </li>
               <li>
                 <svg class="project-feature-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span>Dynamic Temperature Overlays</span>
+                <span>Soil Moisture Sensors</span>
               </li>
               <li>
                 <svg class="project-feature-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span>BlinkIO Integration Nodes</span>
+                <span>Mini Water Pump Auto-Control</span>
+              </li>
+              <li>
+                <svg class="project-feature-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Arduino UNO & ESP8266 Core</span>
               </li>
             </ul>
             <div class="project-tech">
-              <span class="tech-badge">Embedded C</span>
-              <span class="tech-badge">BlinkIO</span>
-              <span class="tech-badge">HTML5</span>
-              <span class="tech-badge">CSS3</span>
-              <span class="tech-badge">IoT Core</span>
+              <span class="tech-badge"><i class="devicon-arduino-plain colored"></i> Arduino</span>
+              <span class="tech-badge"><i class="devicon-chrome-plain colored"></i> BlinkIO</span>
+              <span class="tech-badge"><i class="devicon-c-plain colored"></i> ESP8266</span>
             </div>
             <div class="project-links">
               <a href="#" class="btn btn-secondary" style="padding: 0.6rem 1.25rem; font-size: 0.85rem;">Demo</a>
-              <a href="#" class="btn-icon" aria-label="GitHub Repository">
+              <a href="https://github.com/Kishanfdt" target="_blank" class="btn-icon" aria-label="GitHub Repository">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13v3.87"></path></svg>
               </a>
             </div>
@@ -541,20 +585,20 @@
         <div class="timeline-item">
           <div class="timeline-node"></div>
           <div class="glass-card timeline-card">
-            <span class="timeline-date">JUNE 2024 - PRESENT</span>
+            <span class="timeline-date">JUNE 02, 2025 - JUNE 20, 2025</span>
             <h3 class="timeline-title">AWS Intern</h3>
             <span class="timeline-subtitle">App Innovation Technology</span>
             <p class="timeline-desc">
-              Focusing on Cloud fundamentals and core cloud services. Gaining hands-on learning experience in serverless setups, virtualization, and architectural design principles.
+              Completed an intensive cloud internship focusing on fundamental AWS cloud services. Gained foundational knowledge of architecture best practices, deployment structures, and security configurations.
             </p>
             <div class="timeline-meta">
               <div class="timeline-meta-item">
                 <svg class="timeline-meta-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
-                <span>AWS Cloud Ecosystem</span>
+                <span>EC2, S3, IAM, Lambda, VPC</span>
               </div>
               <div class="timeline-meta-item">
-                <svg class="timeline-meta-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2</polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
-                <span>Hands-on Implementation</span>
+                <svg class="timeline-meta-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                <span>Cloud Fundamentals & Guided Tasks</span>
               </div>
             </div>
           </div>
@@ -580,12 +624,12 @@
           <div class="timeline-item" style="margin-bottom: 2.5rem;">
             <div class="timeline-node" style="width: 14px; height: 14px; left: calc(-2rem - 1px); top: 8px;"></div>
             <div class="glass-card timeline-card" style="padding: 1.5rem;">
-              <span class="timeline-date">2021 - 2025</span>
+              <span class="timeline-date">2023 - 2027 (expected)</span>
               <h4 class="timeline-title" style="font-size: 1.25rem;">B.Tech Information Technology</h4>
               <span class="timeline-subtitle" style="font-size: 0.95rem; margin-bottom: 0.5rem;">Dr N.G.P Institute of Technology</span>
               <div class="timeline-meta-item" style="margin-top: 0.5rem;">
                 <svg class="timeline-meta-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-                <span>Current Score: <strong>7.96 CGPA</strong></span>
+                <span>Current Score: <strong>7.91 CGPA</strong></span>
               </div>
             </div>
           </div>
@@ -594,9 +638,9 @@
           <div class="timeline-item">
             <div class="timeline-node" style="width: 14px; height: 14px; left: calc(-2rem - 1px); top: 8px;"></div>
             <div class="glass-card timeline-card" style="padding: 1.5rem;">
-              <span class="timeline-date">2020 - 2021</span>
+              <span class="timeline-date">2022 - 2023</span>
               <h4 class="timeline-title" style="font-size: 1.25rem;">Higher Secondary Education</h4>
-              <span class="timeline-subtitle" style="font-size: 0.95rem; margin-bottom: 0.5rem;">State Board Syllabus</span>
+              <span class="timeline-subtitle" style="font-size: 0.95rem; margin-bottom: 0.5rem;">St Joseph's Matric Hr Sec School</span>
               <div class="timeline-meta-item" style="margin-top: 0.5rem;">
                 <svg class="timeline-meta-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
                 <span>Final Score: <strong>86.16%</strong></span>
@@ -622,7 +666,7 @@
             <div class="glass-card timeline-card" style="padding: 1.5rem;">
               <span class="timeline-date" style="color: var(--accent-emerald);">🏆 FIRST PRIZE</span>
               <h4 class="timeline-title" style="font-size: 1.25rem;">Startup Tamil Nadu Ideathon</h4>
-              <span class="timeline-subtitle" style="font-size: 0.95rem; margin-bottom: 0px;">State-level innovation contest</span>
+              <span class="timeline-subtitle" style="font-size: 0.95rem; margin-bottom: 0px;">State-level contest held at NGPitech.</span>
             </div>
           </div>
 
@@ -631,18 +675,28 @@
             <div class="timeline-node" style="width: 14px; height: 14px; left: calc(-2rem - 1px); top: 8px; border-color: var(--accent-purple);"></div>
             <div class="glass-card timeline-card" style="padding: 1.5rem;">
               <span class="timeline-date" style="color: var(--accent-purple);">🏆 THIRD PRIZE</span>
-              <h4 class="timeline-title" style="font-size: 1.25rem;">KPRIET 24 Hour Hackathon</h4>
-              <span class="timeline-subtitle" style="font-size: 0.95rem; margin-bottom: 0px;">24-hour sprint developing tech solutions</span>
+              <h4 class="timeline-title" style="font-size: 1.25rem;">KPRIET 24h Hackathon</h4>
+              <span class="timeline-subtitle" style="font-size: 0.95rem; margin-bottom: 0px;">Winners in vFest 2025.</span>
             </div>
           </div>
 
           <!-- Campus Modelathon -->
-          <div class="timeline-item">
+          <div class="timeline-item" style="margin-bottom: 2.5rem;">
             <div class="timeline-node" style="width: 14px; height: 14px; left: calc(-2rem - 1px); top: 8px; border-color: var(--accent-cyan);"></div>
             <div class="glass-card timeline-card" style="padding: 1.5rem;">
               <span class="timeline-date" style="color: var(--accent-cyan);">🏆 SECOND PRIZE</span>
               <h4 class="timeline-title" style="font-size: 1.25rem;">Campus Modelathon</h4>
-              <span class="timeline-subtitle" style="font-size: 0.95rem; margin-bottom: 0px;">Prototyping & system model design</span>
+              <span class="timeline-subtitle" style="font-size: 0.95rem; margin-bottom: 0px;">Organized by Student Development Cell & Yi-YUVA.</span>
+            </div>
+          </div>
+
+          <!-- CodeRush Kanam -->
+          <div class="timeline-item">
+            <div class="timeline-node" style="width: 14px; height: 14px; left: calc(-2rem - 1px); top: 8px; border-color: var(--primary);"></div>
+            <div class="glass-card timeline-card" style="padding: 1.5rem;">
+              <span class="timeline-date" style="color: var(--primary);">🏆 EVENT LEAD</span>
+              <h4 class="timeline-title" style="font-size: 1.25rem;">CodeRush Kanam 2026</h4>
+              <span class="timeline-subtitle" style="font-size: 0.95rem; margin-bottom: 0px;">Successfully organized and hosted CodeRush event.</span>
             </div>
           </div>
         </div>
@@ -663,7 +717,7 @@
             </div>
             <div class="badge-info">
               <h4 class="badge-name">AWS APAC Solutions Architecture</h4>
-              <span class="badge-issuer">Amazon Web Services</span>
+              <span class="badge-issuer">Forage virtual experience program</span>
             </div>
           </div>
 
@@ -672,8 +726,8 @@
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
             </div>
             <div class="badge-info">
-              <h4 class="badge-name">Microsoft Career Essentials in GenAI</h4>
-              <span class="badge-issuer">Microsoft LinkedIn</span>
+              <h4 class="badge-name">Career Essentials in Generative AI</h4>
+              <span class="badge-issuer">Microsoft and LinkedIn</span>
             </div>
           </div>
 
@@ -682,8 +736,15 @@
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
             </div>
             <div class="badge-info">
-              <h4 class="badge-name">Coursera HTML CSS JavaScript</h4>
-              <span class="badge-issuer">Coursera Partner Institutions</span>
+              <h4 class="badge-name">Human Computer Interaction & IoT</h4>
+              <span class="badge-issuer">NPTEL Certifications</span>
+            </div>
+          </div>
+
+          <div class="glass-card badge-card">
+            <div class="badge-info">
+              <h4 class="badge-name">HTML CSS JavaScript</h4>
+              <span class="badge-issuer">Coursera Completion Certificate</span>
             </div>
           </div>
 
@@ -692,18 +753,8 @@
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
             </div>
             <div class="badge-info">
-              <h4 class="badge-name">TCS iON Career Edge</h4>
-              <span class="badge-issuer">TCS iON Portal</span>
-            </div>
-          </div>
-
-          <div class="glass-card badge-card">
-            <div class="badge-icon-wrap">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-            </div>
-            <div class="badge-info">
-              <h4 class="badge-name">ICT Learnathon</h4>
-              <span class="badge-issuer">ICT Academy Certification</span>
+              <h4 class="badge-name">TCS iON Young Professional</h4>
+              <span class="badge-issuer">TCS iON Career Edge Program</span>
             </div>
           </div>
         </div>
@@ -711,7 +762,7 @@
 
       <!-- Leadership -->
       <div>
-        <h3 class="sub-section-title">Leadership</h3>
+        <h3 class="sub-section-title">Leadership & Activities</h3>
         <div class="badges-grid">
           <!-- Rotaract -->
           <div class="glass-card badge-card">
@@ -719,7 +770,7 @@
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
             </div>
             <div class="badge-info">
-              <h4 class="badge-name">Rotaract Club</h4>
+              <h4 class="badge-name">Rotaract Club (2025)</h4>
               <span class="badge-issuer">Chair of International Service Avenue</span>
             </div>
           </div>
@@ -730,8 +781,19 @@
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
             </div>
             <div class="badge-info">
-              <h4 class="badge-name">Secretary</h4>
-              <span class="badge-issuer">Zemac Association</span>
+              <h4 class="badge-name">Secretary (2025-26)</h4>
+              <span class="badge-issuer">Xemac Association, Dept of IT</span>
+            </div>
+          </div>
+
+          <!-- Extracurriculars -->
+          <div class="glass-card badge-card" style="border-color: rgba(6, 182, 212, 0.1);">
+            <div class="badge-icon-wrap" style="color: var(--accent-cyan); background: rgba(6, 182, 212, 0.05); border-color: rgba(6, 182, 212, 0.15);">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            </div>
+            <div class="badge-info">
+              <h4 class="badge-name">Languages & Hobbies</h4>
+              <span class="badge-issuer">Languages: English, Tamil | Hobbies: Cricket, History, Cinema</span>
             </div>
           </div>
         </div>
@@ -752,7 +814,7 @@
         <div class="contact-info">
           <h3 class="text-gradient-cyan" style="font-family: var(--font-heading); font-size: 1.75rem; font-weight: 700; margin-bottom: 0.5rem;">Let's discuss details</h3>
           <p class="contact-para">
-            Whether you want to build a scaling microservice backend, discuss full-stack integrations, or just want to network - send a message.
+            Whether you want to build a scaling frontend platform, discuss AWS cloud integrations, or just want to network - send a message.
           </p>
 
           <div class="contact-details">
@@ -772,7 +834,17 @@
               </div>
               <div class="contact-method-info">
                 <span class="contact-label">Location</span>
-                <span class="contact-value" style="cursor: default;">Tamil Nadu, India</span>
+                <span class="contact-value" style="cursor: default;">Manamadurai, Tamil Nadu, India</span>
+              </div>
+            </div>
+
+            <div class="contact-method">
+              <div class="contact-icon-wrap">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <div class="contact-method-info">
+                <span class="contact-label">Phone</span>
+                <a href="tel:+919047993229" class="contact-value">+91 9047993229</a>
               </div>
             </div>
           </div>
@@ -807,12 +879,12 @@
   <!-- Footer -->
   <footer>
     <div class="container footer-content">
-      <span class="copyright">© 2026 Kishan C. All rights reserved. Designed with custom CSS.</span>
+      <span class="copyright">© 2026 Kishan C. All rights reserved. Designed with custom CSS. | <a href="https://github.com/Kishanfdt/Portfolio" target="_blank" style="color: var(--primary); text-decoration: none; font-weight: 500;">Source Code</a></span>
       <div class="footer-links">
-        <a href="https://github.com/Kishanfdt" target="_blank" class="btn-icon" aria-label="GitHub" style="width: 38px; height: 38px;">
+        <a href="https://github.com/Kishanfdt/Portfolio" target="_blank" class="btn-icon" aria-label="GitHub" style="width: 38px; height: 38px;">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
         </a>
-        <a href="https://www.linkedin.com/in/kishan-c-3b023b314/" target="_blank" class="btn-icon" aria-label="LinkedIn" style="width: 38px; height: 38px;">
+        <a href="https://shorturl.at/ls2ls" target="_blank" class="btn-icon" aria-label="LinkedIn" style="width: 38px; height: 38px;">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
         </a>
       </div>
@@ -823,6 +895,66 @@
   <a href="#top" class="back-to-top" aria-label="Back to Top">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
   </a>
+
+  <!-- Core Javascript Logic -->
+  <script>
+    // Mobile navigation logic
+    const toggleBtn = document.querySelector('.mobile-nav-toggle');
+    const drawer = document.querySelector('.mobile-nav-drawer');
+    const overlay = document.querySelector('.mobile-nav-overlay');
+    const mobileLinks = document.querySelectorAll('.mobile-nav-drawer ul a');
+
+    function toggleMobileNav() {
+      toggleBtn.classList.toggle('active');
+      drawer.classList.toggle('active');
+      overlay.classList.toggle('active');
+    }
+
+    toggleBtn.addEventListener('click', toggleMobileNav);
+    overlay.addEventListener('click', toggleMobileNav);
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', toggleMobileNav);
+    });
+
+    // System Diagnostics Console Typing Effect
+    const consoleLines = [
+      "Initializing compiler sync interfaces...",
+      "Loading portfolio datasets...",
+      "Academic Record: B.Tech IT [CGPA: 7.91]",
+      "Credentials verified: AWS Cloud Intern",
+      "Tech Stack active: Java / React / Node.js",
+      "System integrity check: SECURED & ACTIVE."
+    ];
+
+    let currentLineIndex = 0;
+    const consoleTextEl = document.getElementById('console-txt');
+
+    function typeConsoleLine() {
+      if (currentLineIndex < consoleLines.length) {
+        const text = consoleLines[currentLineIndex];
+        let charIndex = 0;
+        consoleTextEl.textContent = "";
+        
+        const interval = setInterval(() => {
+          if (charIndex < text.length) {
+            consoleTextEl.textContent += text.charAt(charIndex);
+            charIndex++;
+          } else {
+            clearInterval(interval);
+            currentLineIndex++;
+            setTimeout(typeConsoleLine, 2500); // Wait 2.5s before printing next line
+          }
+        }, 40);
+      } else {
+        // Loop back
+        currentLineIndex = 0;
+        setTimeout(typeConsoleLine, 2000);
+      }
+    }
+
+    // Start typing effect after short delay
+    setTimeout(typeConsoleLine, 1000);
+  </script>
 
 </body>
 </html>
